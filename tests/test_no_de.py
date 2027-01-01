@@ -44,3 +44,14 @@ def test_timescape_expansion_rate_matches_published():
     for z in (.3, .55, .93, 2.33):
         t = brentq(lambda s: zt(s) - z, 1e-4, 3)
         assert abs(np.interp(np.log1p(z), M.x, DH) * hub(t) - 1) < 1e-3
+
+
+def test_exact_ruler_free_statistic():
+    """Any rescaling of D_M and D_H together, bin by bin, must leave the paper's statistic unchanged."""
+    import contextlib, io
+    sq = importlib.util.spec_from_file_location("pc", "scripts/17_paper_checks.py"); c = importlib.util.module_from_spec(sq)
+    with contextlib.redirect_stdout(io.StringIO()): sq.loader.exec_module(c)
+    t = c.G["timescape"][200]; s = np.array([.5, 2, 3, .1, 1, 7])[:, None]
+    assert np.allclose(c.exact(c.v, t), c.exact(c.v, t * s))
+    assert np.allclose(c.exact(t * s, t), 0, atol=1e-6)
+    assert abs(c.out["exact_timescape"][0] - 45.6) < .1

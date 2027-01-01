@@ -29,6 +29,10 @@ for 13 points).
 **1. Remove the ruler.** F_AP = D_M/D_H at a single redshift does not depend on the ruler, even one
 whose length evolves. Goodness of fit with F_AP alone:
 
+(Correction, 2027-01-01: the table treats the ratio as Gaussian. Fitting D_M and D_H directly with a free ruler
+in every bin is more accurate and gives timescape chi2 = 45.6, **5.7 sigma**, for DR2 and 3.5 sigma for DR1. Use
+those numbers. `scripts/17_paper_checks.py`.)
+
 | Data | LCDM chi2 | Timescape chi2 | Timescape p-value |
 |---|---|---|---|
 | DESI DR2 (6 redshifts) | 5.9 | 50.5 | 1e-9 (6.1 sigma) |
@@ -36,8 +40,8 @@ whose length evolves. Goodness of fit with F_AP alone:
 | SDSS BOSS/eBOSS (5) | 7.5 | 15.1 | 5e-3 (2.8 sigma) |
 
 **2. How wrong would DESI have to be?** The data sit 5.6%, 8.4% and 6.2% below the best-fit
-timescape at z = 0.71, 0.93 and 1.32. No choice of void fraction helps. A common F_AP error of about
--8% is needed to bring chi2 down to 8.
+timescape at z = 0.71, 0.93 and 1.32. No choice of void fraction helps. A common F_AP error of at
+least about -5% is needed for an acceptable fit (p > 0.05); -8% fits best.
 
 **3. How wrong could the assumed geometry make it?** We simulated the step: pairs of galaxies in a
 timescape universe, mapped into DESI's fiducial coordinates over each tracer's full redshift range,
@@ -47,18 +51,19 @@ DESI's own simulation tests assign 0.1% (arXiv:2406.06085); an earlier general s
 about 1% for models far from the fiducial (arXiv:1908.11508).
 
 **4. Be generous.** With an independent 1% error on every F_AP, timescape still has chi2 = 38 for 6
-points (5.1 sigma).
+points (5.1 sigma; 4.8 sigma with the exact statistic).
 
-**Verdict:** assumed geometry falls short by a factor of about 30. Timescape, in its standard
-tracker form, is rejected by DESI's BAO unless something else distorts F_AP by 6-8%.
+**Verdict:** assumed geometry falls short by a factor of more than 20. Timescape, in its standard
+tracker form, is rejected by DESI's BAO unless something else distorts F_AP by 5-8%.
 
 ## Caveats
 - The simulation does not include reconstruction (the step that sharpens the BAO peak using LCDM
   growth), the survey window, or how structure grows and galaxies move in timescape, for which no
-  full theory exists. We know of no reason for a 6-8% effect, but have not excluded one. The
+  full theory exists. We know of no reason for a 5-8% effect, but have not excluded one. The
   definitive test is a timescape reanalysis of the galaxy maps (method: arXiv:1811.11963, which
   found BOSS consistent with timescape at that precision).
-- The z = 0.93 bin carries most weight: without it the F_AP preference for LCDM falls from 45 to 12.
+- The z = 0.93 bin carries most weight: without it the F_AP preference for LCDM falls from 45 to 12
+  (exact statistic: 39 to 11, and timescape is then rejected at only 2.9 sigma).
   SDSS has no equivalent bin. SDSS and DESI also share some sky, so they are not fully independent.
 - This applies to timescape, not to all backreaction models. arXiv:2612.05125 finds that verdicts on
   a different family depend on how light propagation is modelled.

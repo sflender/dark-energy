@@ -46,6 +46,9 @@ a Pantheon+ step of -0.009 +- 0.009, a signal that *strengthened* to 3.3 sigma w
 a disagreement between the samples. All three were wrong. Corrected above; a regression test was
 added. Only Pantheon+ results with a free step were affected.
 
+## Draft paper
+[`paper/timescape.pdf`](paper/timescape.pdf): a ruler-free test of timescape with DESI. Draft, not peer reviewed.
+
 ## The size of the cosmological constant
 See [`COSMOLOGICAL_CONSTANT.md`](COSMOLOGICAL_CONSTANT.md).
 
@@ -99,6 +102,8 @@ reproduction that frees both together across samples; no claim of priority is ma
     python scripts/14_sn_selection.py
     python scripts/15_vacuum_energy.py
     python scripts/16_boss_crosscheck.py
+    python scripts/17_paper_checks.py
+    python scripts/18_paper_figure.py
 
 Data commits used: sn_data 61d9643, bao_data bb0c1c9, planck-lite-py 2c0d0f6.
 Third-party data are not redistributed here.

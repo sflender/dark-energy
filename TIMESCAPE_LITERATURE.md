@@ -16,7 +16,7 @@ not new in kind, and neither is the method. What looks new is the combination an
 Timescape's authors reply to DES (arXiv:2412.15143; also arXiv:2504.01669, section 4.6.3) that:
 1. **The ruler is calibrated with LCDM.** This does not affect our main test: F_AP does not use the ruler.
 2. **BAO must be extracted from raw galaxy maps assuming timescape.** This still applies. Our simulation puts the
-   assumed-geometry error at 0.2% or less against the 6-8% needed, but it leaves out reconstruction. This is
+   assumed-geometry error at 0.2% or less against the 5-8% needed, but it leaves out reconstruction. This is
    the real gap, and only a reanalysis of the maps closes it.
 
 ## Two checks this prompted
@@ -29,15 +29,17 @@ their published equation.
 **Newer DESI data agree.** DESI's Lyman-alpha full-shape measurement (arXiv:2607.27410, 1% at z = 2.33) was
 missing from our test. Including it:
 
-| F_AP only | LCDM chi2 | Timescape chi2 |
+| F_AP only (exact statistic) | LCDM chi2 | Timescape chi2 |
 |---|---|---|
-| DR2 BAO (as before) | 5.9 | 50.5 (6.1 sigma) |
-| With Lyman-alpha full shape | 6.9 | 54.1 (6.4 sigma) |
-| The same, without z = 0.93 | 4.3 | 18.6 (3.3 sigma) |
+| DR2 BAO | 6.1 | 45.6 (5.7 sigma) |
+| With Lyman-alpha full shape | 7.0 | 48.9 (6.0 sigma) |
+| The same, without z = 0.93 | 4.4 | 17.2 (3.1 sigma) |
 
 The full-shape number relies more on LCDM-based modelling than BAO does, so the first row stays our headline.
 The z = 0.93 bin still carries much of the weight. arXiv:2612.40706 independently notes an unusually low
-distortion near z = 1 (2.0-2.8 sigma, local), so a fluctuation there would inflate our number.
+distortion near z = 1 (2.0-2.8 sigma, local), so an error there would inflate our number. In simulations where
+LCDM is true, though, a rejection this strong is typical (`scripts/17_paper_checks.py`). The first version of this page quoted
+6.1, 6.4 and 3.3 sigma, from treating the ratio as Gaussian.
 
 ## What can fairly be claimed
 "To our knowledge, the first test of timescape against DESI, and the first ruler-free rejection of its standard

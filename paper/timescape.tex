@@ -1,0 +1,211 @@
+\documentclass[aps,prd,twocolumn,superscriptaddress,nofootinbib,floatfix]{revtex4-2}
+\usepackage{amsmath,amssymb,graphicx}
+\usepackage[colorlinks,allcolors=blue]{hyperref}
+\newcommand{\fv}{f_{v0}}
+\newcommand{\FAP}{F_{\rm AP}}
+\newcommand{\LCDM}{\ensuremath{\Lambda}CDM}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\begin{document}
+
+\title{A ruler-free test of the timescape cosmology with DESI DR2 baryon acoustic oscillations}
+\author{[Author names to be added]}
+\affiliation{[Affiliation to be added]}
+\date{DRAFT of 1 January 2027, not peer reviewed}
+
+\begin{abstract}
+The timescape cosmology explains the apparent acceleration of the Universe without dark energy, through the
+growth of cosmic voids and the resulting differences between clocks. It fits type Ia supernovae about as well as
+\LCDM. Earlier evidence against it from baryon acoustic oscillations (BAO) was questioned because the BAO ruler had
+been calibrated assuming \LCDM. We avoid the ruler by using only the Alcock--Paczy\'nski ratio $\FAP=D_M/D_H$ at six
+redshifts from the second DESI data release. Flat \LCDM\ fits well ($\chi^2=6.1$ for 5 degrees of freedom). The
+timescape tracker solution does not ($\chi^2=45.6$, $p=1.1\times10^{-8}$, or $5.7\sigma$) for any void fraction. It would be
+acceptable only if the measured ratios were all biased low by about 5\% or more. In a simplified forward model, the \LCDM\
+geometry assumed by DESI biases them by at most 0.2\%. The result relies heavily on the $z=0.934$ bin,
+without which the significance is $2.9\sigma$, and our forward model omits density-field reconstruction. A
+reanalysis of the galaxy catalogs assuming timescape would be the decisive test.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+Cosmic acceleration is normally inferred by assuming that the Universe is described on large scales by a single
+Friedmann--Lema\^itre--Robertson--Walker (FLRW) metric. In the timescape
+cosmology~\cite{Wiltshire2007a,Wiltshire2007b,Wiltshire2009} it is instead described by a Buchert
+average~\cite{Buchert2000} over expanding voids and denser walls. Observers in walls, like us, have clocks that run
+slower than the volume average, and infer acceleration although there is no dark energy. The late-time
+``tracker'' solution has one free parameter besides the Hubble constant: the present void volume fraction $\fv$. It thus
+has as many parameters as flat \LCDM.
+
+Timescape is competitive for supernovae. Refs.~\cite{Dam2017,Lane2024} found it comparable to or better than \LCDM, and
+Ref.~\cite{Seifert2025} reported very strong evidence for it ($\ln B>5$) from Pantheon+. The Dark Energy Survey
+(DES) found a weak preference for it from supernovae alone, but a strong tension between supernovae and
+transverse BAO within timescape, which reversed the preference~\cite{Camilleri2024}. The authors of timescape
+replied that this BAO analysis made only geometric adjustments to an FLRW pipeline, using a ruler calibrated
+with \LCDM~\cite{Seifert2025,CosmoVerse2025}.
+
+The ratio of radial to transverse BAO scales does not depend on the ruler. Ref.~\cite{Heinesen2019} identified it as the most
+powerful BAO discriminator between the two models and measured it from BOSS galaxies assuming each in turn. Both
+were acceptable at 5\% precision on the ratio. DESI~\cite{DESIDR2} now reaches 1.6\% in one bin. The same ratio has been used
+to test for acceleration without a model~\cite{Herold2026}, and other averaged models have been compared with DESI
+BAO~\cite{Davari2026}. To our knowledge, timescape itself has not been tested against DESI.
+
+\section{Model and data}
+\paragraph*{Timescape distances.} We use the tracker solution~\cite{Wiltshire2009} in the form of Ref.~\cite{Heinesen2019}.
+In terms of the volume-average time $t$,
+\begin{align}
+1+z&=\frac{2^{4/3}\,t^{1/3}(t+b)}{\fv^{1/3}\bar H_0\,t\,(2t+3b)^{4/3}},\\
+H(t)&=\frac{3(2t^2+3bt+2b^2)}{t(2t+3b)^2},\\
+D_M&=(1+z)\,c\,t^{2/3}\left[\mathcal F(t_0)-\mathcal F(t)\right],\quad D_H=c/H,
+\end{align}
+where $H$ is the dressed Hubble parameter inferred by wall observers and $b$, $\bar H_0$ and $\mathcal F$ are given
+in Ref.~\cite{Heinesen2019}. Here $D_M\equiv(1+z)D_A$. Then
+\begin{equation}
+\FAP(z)=D_M/D_H
+\end{equation}
+depends only on $\fv$. For flat \LCDM\ it depends only on $\Omega_m$. In both models the sound horizon and the Hubble
+constant cancel, so neither early-Universe calibration nor the ratio of dark to baryonic matter enters.
+
+\paragraph*{Data.} We use the six DESI DR2 redshifts with separate measurements of $D_M/r_d$ and
+$D_H/r_d$~\cite{DESIDR2}, with their published covariance. Different bins are uncorrelated in it. The lowest-redshift
+galaxy sample provides only an isotropic distance and is not used. As checks we use DESI DR1~\cite{DESIDR1}, SDSS
+BOSS and eBOSS~\cite{Alam2017,eBOSS2021}, and the DESI DR2 Lyman-$\alpha$ full-shape result~\cite{DESILya}.
+
+\paragraph*{Statistic.} Ratios of Gaussian variables are not Gaussian. We therefore fit the pairs
+$\mathbf d_i=(D_M,D_H)_i/r_d$ directly with a separate free ruler scale $s_i$ in every bin:
+\begin{equation}
+\chi^2(\theta)=\sum_i\min_{s_i}\left[\mathbf d_i-s_i\mathbf m_i(\theta)\right]^{T}C_i^{-1}\left[\mathbf d_i-s_i\mathbf m_i(\theta)\right].
+\end{equation}
+Six pairs, six scales and one model parameter leave 5 degrees of freedom. This uses only $\FAP$. Treating
+$\FAP$ as Gaussian would give a larger significance ($\chi^2=50.5$, $6.1\sigma$). Quoted significances are two-sided
+Gaussian equivalents of the $\chi^2$ goodness-of-fit probability.
+
+\section{Results}
+\begin{figure}
+\includegraphics[width=\columnwidth]{fap.pdf}
+\caption{Alcock--Paczy\'nski ratio relative to the best-fit flat \LCDM\ model. No single void fraction in the shaded range
+fits the points at $z=0.706$, 0.934 and 1.321 together. The full-shape point is at the same redshift as the last BAO point and is offset for
+clarity; it is not in the baseline fit. Error bars are $1\sigma$.}
+\label{fig:fap}
+\end{figure}
+
+\begin{table}
+\caption{Goodness of fit using $\FAP$ alone. $N$ is the number of redshifts; there are $N-1$ degrees of freedom.}
+\label{tab:fits}
+\begin{ruledtabular}
+\begin{tabular}{lcccc}
+ & & \LCDM & \multicolumn{2}{c}{Timescape}\\
+Data & $N$ & $\chi^2$ & $\chi^2$ & signif.\\
+\hline
+DESI DR2 BAO (baseline) & 6 & 6.1 & 45.6 & $5.7\sigma$\\
+\quad without $z=0.510$ & 5 & 2.4 & 44.4 & $5.8\sigma$\\
+\quad without $z=0.706$ & 5 & 5.0 & 39.5 & $5.4\sigma$\\
+\quad without $z=0.934$ & 5 & 4.6 & 15.3 & $2.9\sigma$\\
+\quad without $z=1.321$ & 5 & 5.5 & 37.9 & $5.3\sigma$\\
+\quad without $z=1.484$ & 5 & 5.9 & 45.5 & $5.9\sigma$\\
+\quad without $z=2.330$ & 5 & 6.1 & 45.0 & $5.9\sigma$\\
+\quad extra 1\% error per bin & 6 & 5.2 & 34.7 & $4.8\sigma$\\
+\quad extra 2\% error per bin & 6 & 3.6 & 20.6 & $3.3\sigma$\\
+\quad with Ly$\alpha$ full shape & 6 & 7.0 & 48.9 & $6.0\sigma$\\
+DESI DR1 BAO\footnotemark[1] & 5 & 7.3 & 20.0 & $3.5\sigma$\\
+SDSS BAO\footnotemark[2] & 5 & 7.5 & 15.1 & $2.8\sigma$\\
+\end{tabular}
+\end{ruledtabular}
+\footnotetext[1]{A subset of the DR2 data, so not independent of it.}
+\footnotetext[2]{Treats $\FAP$ as Gaussian. Shares some sky with DESI.}
+\end{table}
+
+Figure~\ref{fig:fap} and Table~\ref{tab:fits} show the results. \LCDM\ gives $\Omega_m=0.300\,^{+0.018}_{-0.016}$ and
+$\chi^2=6.1$. Timescape gives $\fv=0.71\,^{+0.03}_{-0.03}$ and $\chi^2=45.6$. The parameter error describes only the
+width of the minimum, since the fit is poor. The best-fit value is unremarkable, close to the $\fv=0.695^{+0.041}_{-0.051}$ inferred
+from the CMB~\cite{Duley2013}. The failure is one of shape: the data lie 5.6\%, 8.4\% and 6.2\% below the
+best fit at $z=0.706$, 0.934 and 1.321.
+
+\paragraph*{Expected strength.} We simulated 20\,000 data sets from each best-fit model and refitted both. If \LCDM\ is
+true, $\Delta\chi^2\equiv\chi^2_{\rm timescape}-\chi^2_{\Lambda{\rm CDM}}$ is $46\pm14$ (mean and standard deviation). If
+timescape is true it is $-17\pm9$, with a largest value of 15. The observed 39.5 is typical of \LCDM\ and was never
+reached under timescape.
+
+\paragraph*{Dependence on one bin.} Removing $z=0.934$, the most precise bin, lowers the significance to $2.9\sigma$. That bin contributes
+1.0 to the \LCDM\ $\chi^2$, so it is not an outlier in that model. However, an unusually low distortion near $z\simeq1$
+has been noted in the same data~\cite{Chavan2026}, and SDSS has no equivalent bin. An unrecognized error there would
+weaken our conclusion substantially.
+
+\paragraph*{Supernovae.} Supernovae and BAO also require different void fractions. Fitting DES-Dovekie~\cite{Popovic2026} with a free
+absolute magnitude gives $\fv=0.85$. All DESI DR2 BAO distances with one free ruler give
+$\fv=0.68\pm0.01$ with $\chi^2=59.5$ for 11 degrees of freedom (\LCDM: 10.3). This is the tension reported in
+Ref.~\cite{Camilleri2024}. We find timescape slightly worse than \LCDM\ for Pantheon+~\cite{Brout2022}
+($\Delta\chi^2=5.1$), using the published distances. Ref.~\cite{Seifert2025} refits the light curves and finds the
+opposite. We have not reproduced that analysis, and our main result does not use supernovae.
+
+\section{Could the assumed geometry be responsible?}
+DESI converts angles and redshifts to distances with a \LCDM\ geometry and then measures dilations relative
+to it. The concern that this hides agreement with timescape does not involve the ruler, so it applies here.
+
+\paragraph*{Required bias.} If every timescape prediction for $\FAP$ is multiplied by a common factor, the fit becomes acceptable
+($p>0.05$) only for a reduction of about 5\% or more, and is best near 8\% ($\chi^2=8.1$).
+
+\paragraph*{Estimated bias.} We built a forward model of this step. Galaxy pairs have a correlation function with a BAO
+peak in true timescape separations. They are mapped into DESI's fiducial coordinates across the full redshift width
+of each tracer, and fitted with a standard anisotropic template with free dilations and broadband terms. We compare the
+recovered $\FAP$ with the true value at the effective redshift. For $\fv=0.68$, 0.76 and 0.85, and for changes of
+$\pm40\%$ in peak damping and $\pm15\%$ in matter density, the error is at most 0.21\% in any bin. It vanishes when the
+fiducial geometry is the true one. For comparison, DESI's own mock tests, which do include reconstruction but only FLRW cosmologies, assign 0.1\% to
+the anisotropic dilation~\cite{DESIfid}. A more general study found errors of about 1\% in the BAO scale when the true
+model is far from the fiducial~\cite{Heinesen2020}.
+Even an extra independent 1\% error per bin leaves $4.8\sigma$.
+
+\paragraph*{What is missing.} The model omits density-field reconstruction, which sharpens the galaxy BAO peak using
+displacements computed with \LCDM\ growth. It also omits the survey window, and it assumes that galaxy
+clustering and redshift-space distortions in timescape resemble those of \LCDM. No complete theory of structure growth in timescape
+exists to test that assumption. We know of no mechanism that gives a coherent 5\% shift, but have not excluded one.
+
+\paragraph*{Comparison with BOSS.} Ref.~\cite{Heinesen2019} did fit galaxies assuming timescape, without reconstruction. In CMASS it
+found a distortion $\epsilon=0.021\pm0.017$, where
+$(1+\epsilon)^3=\alpha_\parallel/\alpha_\perp$. This places the data about 6\% below timescape with $\fv=0.785$ at
+$z\simeq0.55$. The direction and size match DESI's at $z=0.706$, but the significance is only $1.3\sigma$. The same galaxies
+analyzed assuming \LCDM\ lie only $0.4\sigma$ below the same prediction, so this is at most weak support.
+
+\section{Conclusions}
+Using only ratios of distances at the same redshift, DESI DR2 BAO reject the timescape tracker solution at
+$5.7\sigma$, while flat \LCDM\ fits well. The result does not depend on the sound horizon, on the Hubble
+constant, or on supernovae. It therefore answers the objection that earlier BAO evidence used a \LCDM-calibrated ruler. It does
+not fully answer the objection that BAO should be extracted from galaxy catalogs assuming timescape. Our
+estimate puts that effect more than twenty times below what is needed, but without reconstruction.
+
+Three limits apply. The significance depends strongly on one redshift bin. The test concerns the
+tracker solution, not every model with backreaction; verdicts on others depend on how light propagation is
+treated~\cite{Davari2026}. And it says nothing in favor of a cosmological constant over evolving dark energy.
+Applying the method of Ref.~\cite{Heinesen2019} to the DESI catalogs, with and without reconstruction, would settle the
+remaining question.
+
+\begin{acknowledgments}
+The analysis, code and text of this draft were produced largely by an AI system (Claude, Anthropic) under human direction.
+They have not yet been checked by a cosmologist. The code and results are public at
+\url{https://github.com/sflender/dark-energy}. We used public data from DESI, SDSS, DES and Pantheon+, as distributed with Cobaya.
+\end{acknowledgments}
+
+\begin{thebibliography}{99}
+\bibitem{Wiltshire2007a} D.~L. Wiltshire, New J. Phys. \textbf{9}, 377 (2007), \arx{gr-qc/0702082}.
+\bibitem{Wiltshire2007b} D.~L. Wiltshire, Phys. Rev. Lett. \textbf{99}, 251101 (2007), \arx{0709.0732}.
+\bibitem{Wiltshire2009} D.~L. Wiltshire, Phys. Rev. D \textbf{80}, 123512 (2009), \arx{0909.0749}.
+\bibitem{Buchert2000} T. Buchert, Gen. Relativ. Gravit. \textbf{32}, 105 (2000), \arx{gr-qc/9906015}.
+\bibitem{Dam2017} L.~H. Dam, A. Heinesen, and D.~L. Wiltshire, Mon. Not. R. Astron. Soc. \textbf{472}, 835 (2017), \arx{1706.07236}.
+\bibitem{Lane2024} Z.~G. Lane, A. Seifert, R. Ridden-Harper, and D.~L. Wiltshire, Mon. Not. R. Astron. Soc., \href{https://doi.org/10.1093/mnras/stae2437}{doi:10.1093/mnras/stae2437}, \arx{2311.01438}.
+\bibitem{Seifert2025} A. Seifert, Z.~G. Lane, M. Galoppo, R. Ridden-Harper, and D.~L. Wiltshire, Mon. Not. R. Astron. Soc. Lett. \textbf{537}, L55 (2025), \arx{2412.15143}.
+\bibitem{Camilleri2024} R. Camilleri \textit{et al.} (DES Collaboration), Mon. Not. R. Astron. Soc., \href{https://doi.org/10.1093/mnras/stae1988}{doi:10.1093/mnras/stae1988}, \arx{2406.05048}.
+\bibitem{CosmoVerse2025} E. Di Valentino \textit{et al.}, Phys. Dark Universe \textbf{49}, 101965 (2025), \arx{2504.01669}.
+\bibitem{Heinesen2019} A. Heinesen, C. Blake, Y.-Z. Li, and D.~L. Wiltshire, J. Cosmol. Astropart. Phys. 03 (2019) 003, \arx{1811.11963}.
+\bibitem{DESIDR2} M. Abdul-Karim \textit{et al.} (DESI Collaboration), Phys. Rev. D \textbf{112}, 083515 (2025), \arx{2503.14738}.
+\bibitem{Herold2026} L. Herold, G.~E. Addison, and A.~G. Riess, \arx{2610.40785}.
+\bibitem{Davari2026} Z. Davari and S. Appleby, \arx{2612.05125}.
+\bibitem{DESIDR1} A.~G. Adame \textit{et al.} (DESI Collaboration), J. Cosmol. Astropart. Phys. 02 (2025) 021, \arx{2404.03002}.
+\bibitem{Alam2017} S. Alam \textit{et al.}, Mon. Not. R. Astron. Soc., \href{https://doi.org/10.1093/mnras/stx721}{doi:10.1093/mnras/stx721}, \arx{1607.03155}.
+\bibitem{eBOSS2021} S. Alam \textit{et al.} (eBOSS Collaboration), Phys. Rev. D \textbf{103}, 083533 (2021), \arx{2007.08991}.
+\bibitem{DESILya} A.~G. Adame \textit{et al.} (DESI Collaboration), \arx{2607.27410}.
+\bibitem{Duley2013} J.~A.~G. Duley, M.~A. Nazer, and D.~L. Wiltshire, Class. Quantum Grav. \textbf{30}, 175006 (2013), \arx{1306.3208}.
+\bibitem{Chavan2026} P. Chavan and T. Guha Sarkar, \arx{2612.40706}.
+\bibitem{Popovic2026} B. Popovic \textit{et al.} (DES Collaboration), Mon. Not. R. Astron. Soc., \href{https://doi.org/10.1093/mnras/stag632}{doi:10.1093/mnras/stag632}, \arx{2511.07517}.
+\bibitem{Brout2022} D. Brout \textit{et al.}, Astrophys. J. \textbf{938}, 110 (2022), \arx{2202.04077}.
+\bibitem{DESIfid} A. P\'erez-Fern\'andez \textit{et al.}, J. Cosmol. Astropart. Phys. 01 (2025) 144, \arx{2406.06085}.
+\bibitem{Heinesen2020} A. Heinesen, C. Blake, and D.~L. Wiltshire, J. Cosmol. Astropart. Phys. 01 (2020) 038, \arx{1908.11508}.
+\end{thebibliography}
+\end{document}

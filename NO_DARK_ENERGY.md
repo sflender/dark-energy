@@ -62,7 +62,8 @@ tracker form, is rejected by DESI's BAO unless something else distorts F_AP by 6
   SDSS has no equivalent bin. SDSS and DESI also share some sky, so they are not fully independent.
 - This applies to timescape, not to all backreaction models. arXiv:2612.05125 finds that verdicts on
   a different family depend on how light propagation is modelled.
-- We found no published test of timescape against DESI BAO, but the search was brief.
+- A fuller literature search found no published test of timescape against DESI BAO, but the DES team had
+  already disfavoured it using SDSS BAO. See [`TIMESCAPE_LITERATURE.md`](TIMESCAPE_LITERATURE.md).
 - The supernova magnitudes include bias and peculiar-velocity corrections that assume standard
   cosmology. arXiv:2412.15143 refits light curves differently and reports that Pantheon+
   *favours* timescape; we do not reproduce that treatment.
@@ -72,5 +73,5 @@ tracker form, is rejected by DESI's BAO unless something else distorts F_AP by 6
   (arXiv:2601.13785). The BAO-only column does not depend on it.
 
 Code: `scripts/08_no_dark_energy.py`, `09_no_de_robustness.py`, `10_ap_only.py`, `11_geometry_bias.py`,
-`12_ap_sdss.py`. The timescape distances
+`12_ap_sdss.py`, `16_boss_crosscheck.py`. The timescape distances
 are checked against direct integration and the published deceleration parameter.

@@ -33,3 +33,14 @@ def test_geometry_simulation_null():
     assert max(abs(v) for v in g.recover("lcdm", g.OMF, "LRG3+ELG1")) < .01
     # and it must be able to see an error: a wrong ruler must come back as one
     assert abs(g.recover("lcdm", g.OMF, "LRG3+ELG1", rd=g.RD * 1.02)[0] - 2) < .05
+
+
+def test_timescape_expansion_rate_matches_published():
+    """D_H against the dressed expansion rate, eq. 2.19 of arXiv:1811.11963."""
+    f = .785; H = 2 * (2 + f) / (4 * f * f + f + 4); b = 2 * (1 - f) * (2 + f) / (9 * f * H)
+    zt = lambda t: 2 ** (4 / 3) * t ** (1 / 3) * (t + b) / (f ** (1 / 3) * H * t * (2 * t + 3 * b) ** (4 / 3)) - 1
+    hub = lambda t: 3 * (2 * t * t + 3 * b * t + 2 * b * b) / (t * (2 * t + 3 * b) ** 2)
+    _, DH = M.dist("timescape", f)
+    for z in (.3, .55, .93, 2.33):
+        t = brentq(lambda s: zt(s) - z, 1e-4, 3)
+        assert abs(np.interp(np.log1p(z), M.x, DH) * hub(t) - 1) < 1e-3

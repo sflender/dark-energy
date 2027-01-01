@@ -24,3 +24,12 @@ def test_timescape():
             t = brentq(lambda u: zt(u) - z, 1e-5, t0)
             dA = t ** (2 / 3) * quad(lambda u: 2 / ((2 + fv(u)) * u ** (2 / 3)), t, t0)[0]
             assert abs(np.interp(np.log1p(z), M.x, DM) / ((1 + z) * dA) - 1) < 2e-3
+
+
+def test_geometry_simulation_null():
+    """If the true geometry is DESI's fiducial one, the simulated analysis must be unbiased."""
+    sp = importlib.util.spec_from_file_location("gb", "scripts/11_geometry_bias.py")
+    g = importlib.util.module_from_spec(sp); sp.loader.exec_module(g)
+    assert max(abs(v) for v in g.recover("lcdm", g.OMF, "LRG3+ELG1")) < .01
+    # and it must be able to see an error: a wrong ruler must come back as one
+    assert abs(g.recover("lcdm", g.OMF, "LRG3+ELG1", rd=g.RD * 1.02)[0] - 2) < .05

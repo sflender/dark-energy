@@ -44,6 +44,10 @@ equally good, so this pattern cannot tell them apart.
 [`predictions/PREDICTIONS.md`](predictions/PREDICTIONS.md) fixes, ahead of DESI's next release, what each
 explanation predicts and the rules for rejecting it.
 
+## Could there be no dark energy at all?
+See [`NO_DARK_ENERGY.md`](NO_DARK_ENERGY.md): simple matter-only models fail on BAO and on supernovae
+separately; timescape fits supernovae but not BAO, with one loophole.
+
 ## Not new
 The low-z offset was raised in arXiv:2408.07175 and disputed by DES in arXiv:2501.06664.
 The tau dependence is in arXiv:2504.16932 and arXiv:2504.21813. This is an independent
@@ -75,6 +79,8 @@ reproduction that frees both together across samples; no claim of priority is ma
     python scripts/05_predict.py      # rewrites registered inputs: do not commit changes
     python scripts/06_forecast.py
     python scripts/07_sn_step.py
+    python scripts/08_no_dark_energy.py
+    python scripts/09_no_de_robustness.py
 
 Data commits used: sn_data 61d9643, bao_data bb0c1c9, planck-lite-py 2c0d0f6.
 Third-party data are not redistributed here.

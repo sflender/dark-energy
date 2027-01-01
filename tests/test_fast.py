@@ -33,3 +33,11 @@ def test_background():
     H, DM = g.solve(.675, .1421)
     assert abs(np.interp(np.log(2), g.x, DM) / r.comoving_radial_distance(1.) - 1) < 1e-5
     assert abs(horizons(.0223, .1421)[1] / r.get_derived_params()["rdrag"] - 1) < 1e-4
+
+
+def test_lowz_flag():
+    """Regression: DES supernovae inside Pantheon+ (survey 10) were once flagged as low-z."""
+    for n in ("PantheonPlus", "DES-Dovekie", "DESY5"):
+        z, _, _, _, low = data.load_sn(n)
+        assert z[low].max() < .16, n
+        assert np.median(z[~low]) > .2, n

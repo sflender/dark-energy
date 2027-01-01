@@ -39,7 +39,7 @@ def load_sn(name):
         d = np.genfromtxt(f"{SNE}/PantheonPlus/Pantheon+SH0ES.dat", names=True, dtype=None, encoding=None)
         cov = np.loadtxt(f"{SNE}/PantheonPlus/Pantheon+SH0ES_STAT+SYS.cov", skiprows=1).reshape(len(d), -1)
         k = d["zHD"] > 0.01
-        high = np.isin(d["IDSURVEY"], [1, 4, 15, 100, 101, 106])   # SDSS SNLS PS1 HST
+        high = np.isin(d["IDSURVEY"], [1, 4, 10, 15, 100, 101, 106])   # SDSS SNLS DES PS1 HST
         return d["zHD"][k], d["zHEL"][k], d["m_b_corr"][k], cov[np.ix_(k, k)], ~high[k]
     if name == "Union3":                                           # binned: no survey IDs
         z, zh, m = np.loadtxt(f"{SNE}/Union3/lcparam_full.txt", usecols=(1, 2, 4)).T

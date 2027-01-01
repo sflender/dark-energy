@@ -12,7 +12,7 @@ Full CMB: Planck 2018 plik-lite TTTEEE, low-l TT bins, tau prior, ACT DR6 + Plan
 | Supernovae | Published | Baseline | Free low-z SN step | tau free | Both free |
 |---|---|---|---|---|---|
 | none | 3.1 | 2.8 | n/a | 1.5 | n/a |
-| Pantheon+ | 2.8 | 2.7 | 3.3 | 2.0 | 2.6 |
+| Pantheon+ | 2.8 | 2.7 | 2.6 | 2.0 | 1.6 |
 | Union3 | 3.8 | 3.7 | 2.8 | 2.9 | 1.8 |
 | DES-SN5YR (superseded) | 4.2 | 4.1 | 2.3 | 3.6 | 1.0 |
 | DES-Dovekie | 3.2 | 3.2 | 1.9 | 2.5 | 0.4 |
@@ -21,8 +21,8 @@ All in Gaussian sigma from delta chi2 with 2 extra parameters. Published: DESI D
 (arXiv:2503.14738, table 6) and DES-Dovekie (arXiv:2511.07517).
 
 **Low-z step.** With LCDM, DES-Dovekie wants its external low-z supernovae shifted by
-0.036 +- 0.012 mag relative to DES; Pantheon+ wants -0.009 +- 0.009 (none). The two
-samples disagree about the step. Allowing one *strengthens* the signal in Pantheon+.
++0.036 +- 0.012 mag relative to DES, and Pantheon+ wants +0.014 +- 0.011: same direction,
+smaller. See [`SUPERNOVAE.md`](SUPERNOVAE.md) for where the difference comes from.
 (Step sizes, and the prior-width scan in `results/offset.json`, use the compressed CMB.)
 
 **Simulated universes** (2000 per hypothesis, compressed CMB, DES-Dovekie). Fraction
@@ -39,6 +39,15 @@ equally good, so this pattern cannot tell them apart.
 
 **Optical depth.** Without the large-angle polarisation prior, LCDM prefers tau ~ 0.09
 (Planck: 0.054 +- 0.007) and the SN-free signal falls to 1.5 sigma.
+
+## Correction, 2027-01-01
+The first version flagged the 203 DES supernovae inside Pantheon+ as low-z. It therefore reported
+a Pantheon+ step of -0.009 +- 0.009, a signal that *strengthened* to 3.3 sigma with a free step, and
+a disagreement between the samples. All three were wrong. Corrected above; a regression test was
+added. Only Pantheon+ results with a free step were affected.
+
+## The size of the cosmological constant
+See [`COSMOLOGICAL_CONSTANT.md`](COSMOLOGICAL_CONSTANT.md).
 
 ## Registered predictions
 [`predictions/PREDICTIONS.md`](predictions/PREDICTIONS.md) fixes, ahead of DESI's next release, what each
@@ -85,6 +94,10 @@ reproduction that frees both together across samples; no claim of priority is ma
     python scripts/10_ap_only.py
     python scripts/11_geometry_bias.py
     python scripts/12_ap_sdss.py
+    export DES_SN=...        # clone of des-science/DES-SN5YR (commit c9a4fca)
+    python scripts/13_sn_compare.py
+    python scripts/14_sn_selection.py
+    python scripts/15_vacuum_energy.py
 
 Data commits used: sn_data 61d9643, bao_data bb0c1c9, planck-lite-py 2c0d0f6.
 Third-party data are not redistributed here.

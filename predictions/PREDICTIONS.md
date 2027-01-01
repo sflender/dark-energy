@@ -100,4 +100,11 @@ the existing measurement is -0.009 ± 0.009, already about 2 sigma low.
 - This scores three chosen explanations. All three could be wrong.
 
 ## Amendments
-None.
+
+**2027-01-01, amendment 1 (error in Prediction 3, Pantheon+ sentence only).** A bug counted the 203 DES
+supernovae inside Pantheon+ as low-z. The text above is left as registered, but its last two Pantheon+
+numbers are void. Corrected: `evolving` predicts +0.026 ± 0.008 for Pantheon+ (not +0.012 ± 0.003), and the
+existing measurement is +0.014 ± 0.011 (not -0.009 ± 0.009). That is consistent with `evolving` (0.9 sigma)
+and with zero (1.4 sigma), so the "already about 2 sigma low" remark is withdrawn. `sn_step.json` was
+regenerated. Nothing else changes: DES predictions, BAO predictions, `score.py`, `hypotheses.json` and all
+rules are untouched. No new DESI data had been released.

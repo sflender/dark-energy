@@ -48,7 +48,7 @@ def solve(job):
         if gain < .03: break
     cov = np.linalg.inv(J.T @ J) * np.outer(st, st)
     return dict(sn=name, offset=offset, model=model, chi2=f, x=x.tolist(), err=np.diag(cov).clip(0).__pow__(.5).tolist(),
-                iters=it + 1, last_gain=gain, sec=time.time() - t)
+                cov=cov.tolist(), iters=it + 1, last_gain=gain, sec=time.time() - t)
 
 
 if __name__ == "__main__":

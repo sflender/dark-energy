@@ -1,0 +1,5 @@
+act_dr6_lenslike==1.2.1
+camb==2.1.0
+numpy==2.6.0
+pytest==9.2.0
+scipy==1.18.1

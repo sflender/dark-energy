@@ -1,1 +1,73 @@
-# dark-energy
+# Is dark energy really evolving? Stress tests of the DESI DR2 signal
+
+Step 1 of a longer plan: establish how much of the preference for evolving dark
+energy (w0-wa, "CPL") over a cosmological constant (LCDM) survives its two
+weakest links, before spending effort on theory.
+
+## Results
+
+Preference for evolving dark energy, DESI DR2 BAO + CMB + the named supernovae.
+Full CMB: Planck 2018 plik-lite TTTEEE, low-l TT bins, tau prior, ACT DR6 + Planck lensing.
+
+| Supernovae | Published | Baseline | Free low-z SN step | tau free | Both free |
+|---|---|---|---|---|---|
+| none | 3.1 | 2.8 | n/a | 1.5 | n/a |
+| Pantheon+ | 2.8 | 2.7 | 3.3 | 2.0 | 2.6 |
+| Union3 | 3.8 | 3.7 | 2.8 | 2.9 | 1.8 |
+| DES-SN5YR (superseded) | 4.2 | 4.1 | 2.3 | 3.6 | 1.0 |
+| DES-Dovekie | 3.2 | 3.2 | 1.9 | 2.5 | 0.4 |
+
+All in Gaussian sigma from delta chi2 with 2 extra parameters. Published: DESI DR2
+(arXiv:2503.14738, table 6) and DES-Dovekie (arXiv:2511.07517).
+
+**Low-z step.** With LCDM, DES-Dovekie wants its external low-z supernovae shifted by
+0.036 +- 0.012 mag relative to DES; Pantheon+ wants -0.009 +- 0.009 (none). The two
+samples disagree about the step. Allowing one *strengthens* the signal in Pantheon+.
+(Step sizes, and the prior-width scan in `results/offset.json`, use the compressed CMB.)
+
+**Simulated universes** (2000 per hypothesis, compressed CMB, DES-Dovekie). Fraction
+landing near the observed pair (signal strength, signal strength with a free step):
+
+| Truth | Fraction |
+|---|---|
+| LCDM, no calibration error | 0.2% |
+| LCDM + 0.036 mag low-z step | 11.6% |
+| Evolving dark energy | 12.8% |
+
+Pure chance is a poor explanation. A calibration step and evolving dark energy are
+equally good, so this pattern cannot tell them apart.
+
+**Optical depth.** Without the large-angle polarisation prior, LCDM prefers tau ~ 0.09
+(Planck: 0.054 +- 0.007) and the SN-free signal falls to 1.5 sigma.
+
+## Not new
+The low-z offset was raised in arXiv:2408.07175 and disputed by DES in arXiv:2501.06664.
+The tau dependence is in arXiv:2504.16932 and arXiv:2504.21813. This is an independent
+reproduction that frees both together across samples; no claim of priority is made.
+
+## Caveats
+- Freeing a parameter always costs significance. It shows what the signal *relies on*,
+  not that the SN calibration or Planck polarisation is wrong.
+- A 0.036 mag step is large relative to quoted calibration errors, and the SN covariances
+  already include calibration systematics. tau ~ 0.09 is in strong tension with Planck.
+- Union3 is public only in bins, so its "step" is the two bins at z <= 0.1: a cruder test.
+- Low-l EE is a Gaussian tau prior; lensing uses the CMB-marginalised covariance; Planck is
+  plik-lite rather than DESI's baseline CamSpec. No SPT or ACT primary CMB.
+- Simulations use the compressed CMB, and each truth sits at its own best fit to these data.
+  Two hypotheses fitting equally well is not the same as equal probability.
+- Significances are profile-likelihood. Bayesian evidence is generally less favourable.
+
+## Reproduce
+    pip install -r requirements.txt
+    export DE_DATA=...       # holds clones of CobayaSampler/sn_data and bao_data
+    export PLANCK_LITE=...   # clone of heatherprince/planck-lite-py
+    export ACT_LENS=.../v1.2/  # ACT_dr6_likelihood_v1.2.tgz from NASA LAMBDA
+    export PYTHONPATH=.:scripts OPENBLAS_NUM_THREADS=1
+    python -m pytest tests
+    python scripts/01_offset.py
+    python scripts/02_mocks.py 2000
+    python scripts/03_fullcmb.py
+    python scripts/04_cmb_variants.py
+
+Data commits used: sn_data 61d9643, bao_data bb0c1c9, planck-lite-py 2c0d0f6.
+Third-party data are not redistributed here.

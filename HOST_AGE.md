@@ -57,4 +57,4 @@ These use the 5.4 Gyr age change of Son et al. With the 1.9 Gyr of Wiseman et al
 ## Limits
 - Host ages are model ages from photometry. Dust reddens galaxies like age does. The age scale error is not in the quoted uncertainties.
 - Host age is not the age of the star that exploded; the proposal assumes both give the same slope.
-- We did not use spectroscopic ages, on which the claimed slope is based.
+- The published ages behind the claimed slope, one sample of which is spectroscopic, are tested in [`MEASURED_AGES.md`](MEASURED_AGES.md).

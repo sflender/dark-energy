@@ -33,7 +33,7 @@ Our mapping of the same surveys agrees with theirs. Our errors are larger (4.4 a
 Böhme et al. do not mention correcting for this in the text we read. They also include LoTSS, which we did not.
 
 ## Limits
-- [Oayda et al. 2024](https://arxiv.org/abs/2406.01871) find that removing known nearby sources lowers the dipole, and that those sources point near the CMB direction. We only removed the supergalactic plane.
+- [Oayda et al. 2024](https://arxiv.org/abs/2406.01871) find that removing known nearby sources lowers the dipole, and that those sources point near the CMB direction. We test that in [`LOCAL_SOURCES.md`](LOCAL_SOURCES.md).
 - Expected values are those of Böhme et al. at 20 mJy, used for all flux cuts.
 - We tried many cuts; the tables show the main one fixed by the published analysis.
 

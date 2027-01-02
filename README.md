@@ -62,6 +62,8 @@ added. Only Pantheon+ results with a free step were affected.
 
 [`RADIO_DIPOLE.md`](RADIO_DIPOLE.md): radio galaxies from independent telescopes show an excess too, at about 3σ.
 
+[`LOCAL_SOURCES.md`](LOCAL_SOURCES.md): removing known nearby galaxies takes away about a fifth to a quarter of that excess.
+
 ## Draft paper
 [`paper/timescape.pdf`](paper/timescape.pdf): a ruler-free test of timescape with DESI. Draft, not peer reviewed.
 
@@ -129,6 +131,7 @@ reproduction that frees both together across samples; no claim of priority is ma
     python scripts/25_quasar_dipole.py      # needs healpy; DIPOLE_DATA: zenodo 4448512 in catwise/, 8060755 in quaia/
     python scripts/26_dipole_colour.py
     python scripts/27_radio_dipole.py
+    python scripts/28_local_sources.py
 
 Data commits used: sn_data 61d9643, bao_data bb0c1c9, planck-lite-py 2c0d0f6.
 Third-party data are not redistributed here.

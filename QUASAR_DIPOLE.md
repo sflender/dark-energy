@@ -42,7 +42,7 @@ a random dipole of 1 or 2 per axis. [Published work](https://arxiv.org/abs/2510.
 - [Mittal et al. 2024](https://arxiv.org/abs/2311.14938): Quaia agrees with the CMB once regions near the plane are removed, as we find for G<20.
 
 ## Limits
-- CatWISE and Quaia both use WISE, so they are not fully independent. We did not test radio surveys.
+- CatWISE and Quaia both use WISE, so they are not fully independent. Radio surveys, which are, are in [`RADIO_DIPOLE.md`](RADIO_DIPOLE.md).
 - The expected values for Quaia are from Mittal et al.; we did not rederive them, nor for subsets.
 - Noise is treated as independent between sky pixels. Our mask is slightly stricter than the published one (1.28 against 1.36 million quasars).
 - SPHEREx, an infrared survey with different systematics, is the natural next test.

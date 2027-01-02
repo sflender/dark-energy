@@ -60,6 +60,8 @@ added. Only Pantheon+ results with a free step were affected.
 
 [`QUASAR_DIPOLE.md`](QUASAR_DIPOLE.md): we reproduce the excess at about 4σ, but it depends on sample selection and the average quasar colour varies across the sky. Open anomaly.
 
+[`RADIO_DIPOLE.md`](RADIO_DIPOLE.md): radio galaxies from independent telescopes show an excess too, at about 3σ.
+
 ## Draft paper
 [`paper/timescape.pdf`](paper/timescape.pdf): a ruler-free test of timescape with DESI. Draft, not peer reviewed.
 
@@ -126,6 +128,7 @@ reproduction that frees both together across samples; no claim of priority is ma
     python scripts/24_measured_ages.py
     python scripts/25_quasar_dipole.py      # needs healpy; DIPOLE_DATA: zenodo 4448512 in catwise/, 8060755 in quaia/
     python scripts/26_dipole_colour.py
+    python scripts/27_radio_dipole.py
 
 Data commits used: sn_data 61d9643, bao_data bb0c1c9, planck-lite-py 2c0d0f6.
 Third-party data are not redistributed here.

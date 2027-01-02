@@ -47,6 +47,8 @@ a disagreement between the samples. All three were wrong. Corrected above; a reg
 added. Only Pantheon+ results with a free step were affected.
 
 ## Draft paper
+[`DIRECTIONAL.md`](DIRECTIONAL.md): is the acceleration only in one direction (Sarkar)? The dipole is local and expected; the acceleration stays.
+
 [`paper/timescape.pdf`](paper/timescape.pdf): a ruler-free test of timescape with DESI. Draft, not peer reviewed.
 
 ## The size of the cosmological constant
@@ -105,6 +107,8 @@ reproduction that frees both together across samples; no claim of priority is ma
     python scripts/17_paper_checks.py
     python scripts/18_paper_figure.py
     python scripts/19_updated_data.py
+    python scripts/20_directional.py
+    python scripts/21_directional_checks.py
 
 Data commits used: sn_data 61d9643, bao_data bb0c1c9, planck-lite-py 2c0d0f6.
 Third-party data are not redistributed here.

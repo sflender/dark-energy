@@ -1,0 +1,134 @@
+{
+ "mocks published + motions (counts some twice)": {
+  "min_eig": 0.0017112008767854105,
+  "data": 47.16793492440388,
+  "mean": 43.817190529565615,
+  "frac": 0.351,
+  "accel": 4.404124894770362
+ },
+ "mocks rebuilt, no double counting": {
+  "min_eig": 0.009999999999999726,
+  "data": 47.16793492440388,
+  "mean": 44.57585585858663,
+  "frac": 0.35925,
+  "accel": 4.207454333818977
+ },
+ "DES only hel": {
+  "N": 1619,
+  "accel": 5.280506294693819,
+  "best": {
+   "true": [
+    1411.3489003032446,
+    0.42500000000000004,
+    1.0
+   ],
+   "false": [
+    1439.2326470315456,
+    0.025,
+    0.0125
+   ]
+  }
+ },
+ "DES only CMB": {
+  "N": 1619,
+  "accel": 5.071745130811795,
+  "best": {
+   "true": [
+    1412.1826074272394,
+    0.42500000000000004,
+    0.9666666666666666
+   ],
+   "false": [
+    1437.9052060991526,
+    0.05,
+    0.025
+   ]
+  }
+ },
+ "DES only HD": {
+  "N": 1619,
+  "accel": 5.071727663933322,
+  "best": {
+   "true": [
+    1412.1774775832891,
+    0.42500000000000004,
+    0.9666666666666666
+   ],
+   "false": [
+    1437.8998990803957,
+    0.05,
+    0.025
+   ]
+  }
+ },
+ "C velocity dipole: C2-like: no corrections": {
+  "m2lnL": -8277.241637731271,
+  "qm": -0.3808970291659556,
+  "j": 0.6293954027491425,
+  "accel": 3.5109952307226324,
+  "dipole": 5.666869178362998
+ },
+ "C velocity dipole: + host-mass step": {
+  "m2lnL": -8313.946472282409,
+  "qm": -0.3892172230780867,
+  "j": 0.69661128653931,
+  "accel": 4.272810729151341,
+  "dipole": 5.450259489705504
+ },
+ "C velocity dipole: + populations by survey and redshift": {
+  "m2lnL": -8508.569745406141,
+  "qm": -0.38079192085491964,
+  "j": 0.408123369080002,
+  "accel": 4.912973443886261,
+  "dipole": 5.516841506168062
+ },
+ "C velocity dipole: one population + published bias corrections": {
+  "m2lnL": -8357.94308596701,
+  "qm": -0.4152796751780486,
+  "j": 0.7351637044421774,
+  "accel": 6.438294589593988,
+  "dipole": 5.170995028836218
+ },
+ "C velocity dipole: all": {
+  "m2lnL": -8530.912130829987,
+  "qm": -0.44423527811082847,
+  "j": 0.5652268384852618,
+  "accel": 6.831436478046138,
+  "dipole": 5.0464234764101485
+ },
+ "C fading q dipole, no velocity error (their choice): C2-like: no corrections": {
+  "m2lnL": -8210.126958156226,
+  "qm": -0.26525845214470894,
+  "j": 0.10197626847903773,
+  "accel": 3.3379975002033726,
+  "dipole": 5.310742426189628
+ },
+ "C fading q dipole, no velocity error (their choice): + host-mass step": {
+  "m2lnL": -8248.276211910577,
+  "qm": -0.2130180643346682,
+  "j": -0.21583654512662503,
+  "accel": 3.671453066973323,
+  "dipole": 4.921159903682589
+ },
+ "C fading q dipole, no velocity error (their choice): + populations by survey and redshift": {
+  "m2lnL": -8441.401444196705,
+  "qm": -0.3863063700394017,
+  "j": 0.510899828231645,
+  "accel": 6.677168555422986,
+  "dipole": 4.883127373590433
+ },
+ "C fading q dipole, no velocity error (their choice): one population + published bias corrections": {
+  "m2lnL": -8288.977359197726,
+  "qm": -0.3942625163174449,
+  "j": 0.7013730388137628,
+  "accel": 6.001906384787286,
+  "dipole": 4.941707112525387
+ },
+ "C fading q dipole, no velocity error (their choice): all": {
+  "m2lnL": -8463.354403024967,
+  "qm": -0.42394881968173387,
+  "j": 0.522402133677694,
+  "accel": 6.422831185625778,
+  "dipole": 5.00038676543389
+ }
+}

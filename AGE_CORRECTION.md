@@ -55,7 +55,7 @@ So past acceleration is still preferred, at very roughly 3σ. This is a hint and
 with free curvature corrected DES supernovae alone give 0.5. Without the correction the supernova values are 117 and 135.
 
 ## Is the correction right?
-We did not test its physical basis. Its size in combination with DESI and the CMB depends on the assumed model:
+Its physical basis is tested separately in [`HOST_AGE.md`](HOST_AGE.md). Its size in combination with DESI and the CMB depends on the assumed model:
 - w0wa: A = 0.56 ± 0.43 (Pantheon+), 0.63 ± 0.40 (DES-Dovekie). Neither 0 nor 1 is excluded.
 - ΛCDM: A = -0.22 ± 0.12 and -0.24 ± 0.11. This excludes A = 1 only if ΛCDM is assumed, so it is no argument against someone who doubts ΛCDM.
 

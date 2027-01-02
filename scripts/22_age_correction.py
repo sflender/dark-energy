@@ -17,7 +17,7 @@ dage = lambda z: _s(np.minimum(z, 2.)); dmag = lambda z: .030 * dage(z)
 EDGE = np.array([0, .1, .3, .6, 1., 1.5, 1101.]); xs = np.linspace(0, np.log1p(2.6), 1301); WB = D.whiten(fast.COV)
 
 
-def accel_curve(s, fr, sM, As, dip):
+def accel_curve(s, fr, sM, As, dip, pairs=False):
     """Signed preference for acceleration today, any (Om, OL), as a function of A."""
     z = s.z[fr]; W, _ = s.white(sM); c = np.c_[np.ones(s.N), s.n * T.bulk(z)[:, None] * 100] if dip else np.ones((s.N, 1)); Q = np.linalg.qr(W @ c)[0]
     G, M = [], []
@@ -25,10 +25,10 @@ def accel_curve(s, fr, sM, As, dip):
         for OL in np.unique(np.r_[np.linspace(-1.2, 1.4, 79), Om / 2]):
             m = T.exact_mu(z, s.zh, Om, OL)
             if m is not None and np.isfinite(m).all(): G.append((Om, OL)); M.append(m)
-    G = np.array(G); M = W @ np.array(M).T; M -= Q @ (Q.T @ M); d = W @ np.c_[s.m, dmag(z)]; d -= Q @ (Q.T @ d); a = G[:, 1] > G[:, 0] / 2 + 1e-9; r = []
+    G = np.array(G); M = W @ np.array(M).T; M -= Q @ (Q.T @ M); d = W @ np.c_[s.m, dmag(z)]; d -= Q @ (Q.T @ d); a = G[:, 1] > G[:, 0] / 2 + 1e-9; r, both = [], []
     for A in As:
-        e = d[:, 0] - A * d[:, 1]; c2 = ((e[:, None] - M) ** 2).sum(0); r.append(float(np.sign(c2[~a].min() - c2[a].min()) * abs(c2[~a].min() - c2[a].min()) ** .5))
-    return np.array(r)
+        e = d[:, 0] - A * d[:, 1]; c2 = ((e[:, None] - M) ** 2).sum(0); both.append((c2[a].min(), c2[~a].min())); r.append(float(np.sign(c2[~a].min() - c2[a].min()) * abs(c2[~a].min() - c2[a].min()) ** .5))
+    return np.array(both) if pairs else np.array(r)
 
 
 class Shift:

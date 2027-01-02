@@ -52,6 +52,8 @@ added. Only Pantheon+ results with a free step were affected.
 ## Does supernova ageing remove the acceleration?
 [`AGE_CORRECTION.md`](AGE_CORRECTION.md): at the full proposed size it removes the supernova evidence for acceleration today, but not the need for dark energy.
 
+[`HOST_AGE.md`](HOST_AGE.md): do DES supernovae in older galaxies come out brighter? Weakly, at about a third of the proposed size, with an uncertain age scale.
+
 ## Draft paper
 [`paper/timescape.pdf`](paper/timescape.pdf): a ruler-free test of timescape with DESI. Draft, not peer reviewed.
 
@@ -114,6 +116,7 @@ reproduction that frees both together across samples; no claim of priority is ma
     python scripts/20_directional.py
     python scripts/21_directional_checks.py
     python scripts/22_age_correction.py
+    python scripts/23_host_age.py
 
 Data commits used: sn_data 61d9643, bao_data bb0c1c9, planck-lite-py 2c0d0f6.
 Third-party data are not redistributed here.

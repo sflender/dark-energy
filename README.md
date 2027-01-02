@@ -56,6 +56,11 @@ added. Only Pantheon+ results with a free step were affected.
 
 [`MEASURED_AGES.md`](MEASURED_AGES.md): the published host ages behind the claim, redone with Pantheon+. No significant trend after the standard corrections.
 
+## Follow-up checks
+[`EVOLVING_DRIVERS.md`](EVOLVING_DRIVERS.md): the hint of changing dark energy leans on one DESI bin and, for DES, on nearby supernovae. Neither is shown to be wrong.
+
+[`TIMESCAPE_KEY_POINT.md`](TIMESCAPE_KEY_POINT.md): the DESI point that hurts timescape most looks sound. Timescape is disfavoured at 5.7σ with it and 2.9σ without it.
+
 ## Is the quasar sky too lopsided?
 
 [`QUASAR_DIPOLE.md`](QUASAR_DIPOLE.md): we reproduce the excess at about 4σ, but it depends on sample selection and the average quasar colour varies across the sky. Open anomaly.
@@ -150,6 +155,8 @@ reproduction that frees both together across samples; no claim of priority is ma
     python scripts/38_colour_drift.py
     python scripts/39_tomographic_2024.py      # needs a C compiler; data and code listed in the script
     python scripts/40_tomographic_data.py
+    python scripts/41_evolving_drivers.py
+    python scripts/43_timescape_key_point.py
 
 Data commits used: sn_data 61d9643, bao_data bb0c1c9, planck-lite-py 2c0d0f6.
 Third-party data are not redistributed here.

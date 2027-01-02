@@ -1,0 +1,66 @@
+{
+ "BAO vs CMB, tau prior": {
+  "chi2": 6.938653573697202,
+  "sigma": 2.155304855323598
+ },
+ "BAO vs CMB, no tau prior": {
+  "chi2": 1.0307345063099453,
+  "sigma": 0.5283143102510041
+ },
+ "BAO without BGS vs CMB, tau prior": {
+  "chi2": 7.224648780851218,
+  "sigma": 2.211676276493269
+ },
+ "BAO without BGS vs CMB, no tau prior": {
+  "chi2": 1.2259715417361976,
+  "sigma": 0.6101975275371826
+ },
+ "BAO without LRG1 vs CMB, tau prior": {
+  "chi2": 8.000457626507126,
+  "sigma": 2.3592594463794923
+ },
+ "BAO without LRG1 vs CMB, no tau prior": {
+  "chi2": 1.4721835086091353,
+  "sigma": 0.7079404441237033
+ },
+ "BAO without LRG2 vs CMB, tau prior": {
+  "chi2": 4.147420207621724,
+  "sigma": 1.531206006647676
+ },
+ "BAO without LRG2 vs CMB, no tau prior": {
+  "chi2": 0.37163674508784955,
+  "sigma": 0.21415727955489844
+ },
+ "BAO without LRG3+ELG1 vs CMB, tau prior": {
+  "chi2": 5.819870168455689,
+  "sigma": 1.9230062390546605
+ },
+ "BAO without LRG3+ELG1 vs CMB, no tau prior": {
+  "chi2": 0.9803043060206059,
+  "sigma": 0.5064608191082619
+ },
+ "BAO without ELG2 vs CMB, tau prior": {
+  "chi2": 6.649077505698289,
+  "sigma": 2.0970503912974383
+ },
+ "BAO without ELG2 vs CMB, no tau prior": {
+  "chi2": 1.0456355719827015,
+  "sigma": 0.534713949087028
+ },
+ "BAO without QSO vs CMB, tau prior": {
+  "chi2": 7.246508595833127,
+  "sigma": 2.215939302914033
+ },
+ "BAO without QSO vs CMB, no tau prior": {
+  "chi2": 1.1620682771885609,
+  "sigma": 0.58385235102406
+ },
+ "BAO without Lya vs CMB, tau prior": {
+  "chi2": 7.036750147265363,
+  "sigma": 2.174767133729037
+ },
+ "BAO without Lya vs CMB, no tau prior": {
+  "chi2": 1.0909164490628451,
+  "sigma": 0.5540039441272688
+ }
+}

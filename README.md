@@ -66,6 +66,8 @@ added. Only Pantheon+ results with a free step were affected.
 
 [`REST_FRAME.md`](REST_FRAME.md): supernovae do not share the extra motion that the quasar and radio counts would need, so motion is probably not the cause.
 
+[`DESI_QUASARS.md`](DESI_QUASARS.md): hunting for the cause. Part of the quasar excess looks like a colour-calibration drift, the rest is unexplained. DESI DR1 cannot settle it.
+
 ## Draft paper
 [`paper/timescape.pdf`](paper/timescape.pdf): a ruler-free test of timescape with DESI. Draft, not peer reviewed.
 
@@ -135,6 +137,15 @@ reproduction that frees both together across samples; no claim of priority is ma
     python scripts/27_radio_dipole.py
     python scripts/28_local_sources.py
     python scripts/29_rest_frame.py
+    python scripts/30_desi_redshift_dipole.py   # DIPOLE_DATA/desi: DESI DR1 LSS v1.5 QSO files
+    python scripts/31_quaia_tomography.py
+    python scripts/32_slices.py
+    python scripts/33_clean_sample.py
+    python scripts/34_dust_split.py
+    python scripts/35_desi_counts.py
+    python scripts/36_catwise_spectra.py
+    python scripts/37_bright_stars.py           # DIPOLE_DATA/stars: Gaia counts, see the script
+    python scripts/38_colour_drift.py
 
 Data commits used: sn_data 61d9643, bao_data bb0c1c9, planck-lite-py 2c0d0f6.
 Third-party data are not redistributed here.

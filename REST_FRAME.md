@@ -33,8 +33,9 @@ The larger radio velocity is rejected more strongly (6.8σ for Pantheon+ at z>0.
 
 ## 3. Published evidence pointing the same way
 - [Horstmann et al. 2022](https://arxiv.org/abs/2111.03055): supernovae give 249 ± 51 km/s. That is 2.4σ *below* the CMB value, the opposite direction from the counts. This is the same idea as ours, with older data.
-- [Wu & Xia 2026](https://arxiv.org/abs/2608.30914): the redshifts, rather than the numbers, of DESI quasars give 358 ± 52 km/s. This is the most direct test, as it uses distant quasars. In the
-  same data the *count* dipole is too large, which they blame on leakage and incompleteness. We have not checked their analysis. [Chen et al. 2026](https://arxiv.org/abs/2606.00551) find 444 ± 204 km/s.
+- [Wu & Xia 2026](https://arxiv.org/abs/2608.30914) report 358 ± 52 km/s from the redshifts of DESI quasars. **Corrected 2027-01-02: we no longer count this as support.**
+  When we planted known speeds in the same data, the published estimator did not respond to them. See [`DESI_QUASARS.md`](DESI_QUASARS.md).
+- [Chen et al. 2026](https://arxiv.org/abs/2606.00551) find 444 ± 204 km/s.
 - [Planck 2013](https://arxiv.org/abs/1303.5090): clusters at average z = 0.18 have no bulk flow above 254 km/s (95%).
 
 ## 4. What is left

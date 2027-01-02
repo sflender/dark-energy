@@ -64,6 +64,8 @@ added. Only Pantheon+ results with a free step were affected.
 
 [`LOCAL_SOURCES.md`](LOCAL_SOURCES.md): removing known nearby galaxies takes away about a fifth to a quarter of that excess.
 
+[`REST_FRAME.md`](REST_FRAME.md): supernovae do not share the extra motion that the quasar and radio counts would need, so motion is probably not the cause.
+
 ## Draft paper
 [`paper/timescape.pdf`](paper/timescape.pdf): a ruler-free test of timescape with DESI. Draft, not peer reviewed.
 
@@ -132,6 +134,7 @@ reproduction that frees both together across samples; no claim of priority is ma
     python scripts/26_dipole_colour.py
     python scripts/27_radio_dipole.py
     python scripts/28_local_sources.py
+    python scripts/29_rest_frame.py
 
 Data commits used: sn_data 61d9643, bao_data bb0c1c9, planck-lite-py 2c0d0f6.
 Third-party data are not redistributed here.

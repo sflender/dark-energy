@@ -46,9 +46,10 @@ a Pantheon+ step of -0.009 +- 0.009, a signal that *strengthened* to 3.3 sigma w
 a disagreement between the samples. All three were wrong. Corrected above; a regression test was
 added. Only Pantheon+ results with a free step were affected.
 
-## Draft paper
+## Is the acceleration directional?
 [`DIRECTIONAL.md`](DIRECTIONAL.md): is the acceleration only in one direction (Sarkar)? The dipole is local and expected; the acceleration stays.
 
+## Draft paper
 [`paper/timescape.pdf`](paper/timescape.pdf): a ruler-free test of timescape with DESI. Draft, not peer reviewed.
 
 ## The size of the cosmological constant

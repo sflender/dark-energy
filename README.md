@@ -68,6 +68,8 @@ added. Only Pantheon+ results with a free step were affected.
 
 [`DESI_QUASARS.md`](DESI_QUASARS.md): hunting for the cause. Part of the quasar excess looks like a colour-calibration drift, the rest is unexplained. DESI DR1 cannot settle it.
 
+[`REDSHIFT_DIPOLE_METHOD.md`](REDSHIFT_DIPOLE_METHOD.md): a published way to measure our speed from quasar redshifts does not respond to planted speeds when the steps follow the real sky.
+
 ## Draft paper
 [`paper/timescape.pdf`](paper/timescape.pdf): a ruler-free test of timescape with DESI. Draft, not peer reviewed.
 
@@ -146,6 +148,8 @@ reproduction that frees both together across samples; no claim of priority is ma
     python scripts/36_catwise_spectra.py
     python scripts/37_bright_stars.py           # DIPOLE_DATA/stars: Gaia counts, see the script
     python scripts/38_colour_drift.py
+    python scripts/39_tomographic_2024.py      # needs a C compiler; data and code listed in the script
+    python scripts/40_tomographic_data.py
 
 Data commits used: sn_data 61d9643, bao_data bb0c1c9, planck-lite-py 2c0d0f6.
 Third-party data are not redistributed here.

@@ -13,9 +13,9 @@ Moving towards quasars lowers their redshifts. [Wu & Xia 2026](https://arxiv.org
 - We planted known speeds in the real catalogue and ran the estimator as printed in the paper. **Planted 370, 860, 3,000 and 10,000 km/s all come back as less than 1 km/s.**
   Unplanted data give about 1 km/s, not 358. Separate bins per Galactic cap, other planting directions and shuffled redshifts give the same.
 - The reason: objects are sorted by *observed* redshift, so a shifted quasar moves to the next bin and the average inside each bin stays put.
-  The planted speed returns only if quasars are sorted before the shift, which is possible in simulations but not in real data.
-- We have not seen the authors' code, so we cannot say how 358 arose. We no longer count it as support for the CMB speed. The method comes from
-  [da Silveira Ferreira & Marra 2024](https://arxiv.org/abs/2403.14580); we have not tested their version or data.
+- **Added later on 2027-01-02:** the public code of the parent method ([da Silveira Ferreira & Marra 2024](https://arxiv.org/abs/2403.14580)) sorts again for every trial speed, which the printed formula does not say. We tested that too.
+  It recovers a planted speed only if the redshift cut is made before the boost, unlike the real sky. See [`REDSHIFT_DIPOLE_METHOD.md`](REDSHIFT_DIPOLE_METHOD.md).
+- We have not seen Wu & Xia's code, so we cannot say how 358 arose. We no longer count it as support for the CMB speed.
 - An estimator using the whole redshift distribution does respond (planted 860 returns 880 to 1,000), but is weak: +107 ± 406 km/s along the CMB direction
   with a free level per region, +651 ± 558 with imaging maps as well. That cannot tell 370 from 860.
 

@@ -41,6 +41,33 @@ distortion near z = 1 (2.0-2.8 sigma, local), so an error there would inflate ou
 LCDM is true, though, a rejection this strong is typical (`scripts/17_paper_checks.py`). The first version of this page quoted
 6.1, 6.4 and 3.3 sigma, from treating the ratio as Gaussian.
 
+## Addendum, 2027-01-02: work by S. Nadathur and S. Sarkar
+**DESI's refined distances (arXiv:2608.27830, Nadathur a co-author) confirm our result.** They recombine the overlapping
+galaxy samples, including the bin our result leans on. They find no sign of errors specific to one galaxy type. Same test, their numbers:
+
+| F_AP only, exact statistic | LCDM chi2 | Timescape chi2 | Without the strongest bin |
+|---|---|---|---|
+| DR2 BAO (paper) | 6.1 | 45.6 (5.7 sigma) | 2.9 sigma |
+| Refined, same bins | 5.8 | 44.4 (5.6 sigma) | 2.8 sigma |
+| Refined, finer bins (8 redshifts) | 6.0 | 38.9 (4.7 sigma) | 2.8 sigma |
+
+This uses mostly the same galaxies, so it is a robustness check, not new evidence. The finer bins give a lower significance.
+
+**The shapes of cosmic voids may be an independent test.** BOSS voids give D_M/D_H = 0.686 +- 0.007 at z = 0.57
+(arXiv:2001.11044; measurement in arXiv:1904.01030), and 0.588 +- 0.004 at z = 0.51 from another group (arXiv:2007.07895).
+These are 6% and 8% below timescape for any plausible void fraction: the same direction and size as DESI, at a different
+redshift. We do **not** quote a combined significance:
+- Later work co-authored by Nadathur found such void errors were underestimated (arXiv:2407.02699, 2407.03221), and the two values above
+  come from overlapping data.
+- The measurements model galaxy motions around voids with standard gravity. Timescape says space inside voids
+  is curved and expands differently, so a void need not look round in the averaged geometry.
+
+**Sarkar's claim is different from timescape.** Sah, Rameez and Sarkar (arXiv:2606.09650, 2411.10838) argue from Pantheon+
+that the acceleration is mostly directional, caused by our own motion, and that correcting for supernova ageing leaves the
+Universe decelerating. The ageing correction is disputed (arXiv:2601.13785), and arXiv:2607.20570 finds no such directional
+effect (after fixing a coordinate error that Sarkar's group pointed out, arXiv:2608.02484). These papers do not test against
+DESI BAO. We have not tested a directional model, so our results do not rule it out.
+
 ## What can fairly be claimed
 "To our knowledge, the first test of timescape against DESI, and the first ruler-free rejection of its standard
 tracker solution." Not: "the first evidence against timescape", or "timescape is ruled out".

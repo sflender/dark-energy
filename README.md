@@ -104,6 +104,7 @@ reproduction that frees both together across samples; no claim of priority is ma
     python scripts/16_boss_crosscheck.py
     python scripts/17_paper_checks.py
     python scripts/18_paper_figure.py
+    python scripts/19_updated_data.py
 
 Data commits used: sn_data 61d9643, bao_data bb0c1c9, planck-lite-py 2c0d0f6.
 Third-party data are not redistributed here.

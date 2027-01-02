@@ -56,6 +56,10 @@ added. Only Pantheon+ results with a free step were affected.
 
 [`MEASURED_AGES.md`](MEASURED_AGES.md): the published host ages behind the claim, redone with Pantheon+. No significant trend after the standard corrections.
 
+## Is the quasar sky too lopsided?
+
+[`QUASAR_DIPOLE.md`](QUASAR_DIPOLE.md): we reproduce the excess at about 4σ, but it depends on sample selection and the average quasar colour varies across the sky. Open anomaly.
+
 ## Draft paper
 [`paper/timescape.pdf`](paper/timescape.pdf): a ruler-free test of timescape with DESI. Draft, not peer reviewed.
 
@@ -120,6 +124,8 @@ reproduction that frees both together across samples; no claim of priority is ma
     python scripts/22_age_correction.py
     python scripts/23_host_age.py
     python scripts/24_measured_ages.py
+    python scripts/25_quasar_dipole.py      # needs healpy; DIPOLE_DATA: zenodo 4448512 in catwise/, 8060755 in quaia/
+    python scripts/26_dipole_colour.py
 
 Data commits used: sn_data 61d9643, bao_data bb0c1c9, planck-lite-py 2c0d0f6.
 Third-party data are not redistributed here.

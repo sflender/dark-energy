@@ -10,7 +10,7 @@
 \title{A ruler-free test of the timescape cosmology with DESI DR2 baryon acoustic oscillations}
 \author{[Author names to be added]}
 \affiliation{[Affiliation to be added]}
-\date{DRAFT of 1 January 2027, not peer reviewed}
+\date{DRAFT of 2 January 2027, not peer reviewed}
 
 \begin{abstract}
 The timescape cosmology explains the apparent acceleration of the Universe without dark energy, through the
@@ -20,7 +20,8 @@ been calibrated assuming \LCDM. We avoid the ruler by using only the Alcock--Pac
 redshifts from the second DESI data release. Flat \LCDM\ fits well ($\chi^2=6.1$ for 5 degrees of freedom). The
 timescape tracker solution does not ($\chi^2=45.6$, $p=1.1\times10^{-8}$, or $5.7\sigma$) for any void fraction. It would be
 acceptable only if the measured ratios were all biased low by about 5\% or more. In a simplified forward model, the \LCDM\
-geometry assumed by DESI biases them by at most 0.2\%. The result relies heavily on the $z=0.934$ bin,
+geometry assumed by DESI biases them by at most 0.2\%. DESI's later unified-tracer analysis gives $5.6\sigma$ in the same bins and
+$4.7\sigma$ in finer ones. The result relies heavily on the $z=0.934$ bin,
 without which the significance is $2.9\sigma$, and our forward model omits density-field reconstruction. A
 reanalysis of the galaxy catalogs assuming timescape would be the decisive test.
 \end{abstract}
@@ -67,7 +68,8 @@ constant cancel, so neither early-Universe calibration nor the ratio of dark to 
 \paragraph*{Data.} We use the six DESI DR2 redshifts with separate measurements of $D_M/r_d$ and
 $D_H/r_d$~\cite{DESIDR2}, with their published covariance. Different bins are uncorrelated in it. The lowest-redshift
 galaxy sample provides only an isotropic distance and is not used. As checks we use DESI DR1~\cite{DESIDR1}, SDSS
-BOSS and eBOSS~\cite{Alam2017,eBOSS2021}, and the DESI DR2 Lyman-$\alpha$ full-shape result~\cite{DESILya}.
+BOSS and eBOSS~\cite{Alam2017,eBOSS2021}, the DESI DR2 Lyman-$\alpha$ full-shape result~\cite{DESILya}, and
+the unified-tracer reanalysis of the DR2 galaxies and quasars~\cite{Sanders2026}.
 
 \paragraph*{Statistic.} Ratios of Gaussian variables are not Gaussian. We therefore fit the pairs
 $\mathbf d_i=(D_M,D_H)_i/r_d$ directly with a separate free ruler scale $s_i$ in every bin:
@@ -105,12 +107,17 @@ DESI DR2 BAO (baseline) & 6 & 6.1 & 45.6 & $5.7\sigma$\\
 \quad extra 1\% error per bin & 6 & 5.2 & 34.7 & $4.8\sigma$\\
 \quad extra 2\% error per bin & 6 & 3.6 & 20.6 & $3.3\sigma$\\
 \quad with Ly$\alpha$ full shape & 6 & 7.0 & 48.9 & $6.0\sigma$\\
-DESI DR1 BAO\footnotemark[1] & 5 & 7.3 & 20.0 & $3.5\sigma$\\
-SDSS BAO\footnotemark[2] & 5 & 7.5 & 15.1 & $2.8\sigma$\\
+DR2 unified tracer\footnotemark[1] & 6 & 5.8 & 44.4 & $5.6\sigma$\\
+\quad without $z=0.950$ & 5 & 4.1 & 14.6 & $2.8\sigma$\\
+DR2 unified, finer bins\footnotemark[1] & 8 & 6.0 & 38.9 & $4.7\sigma$\\
+\quad without $z=0.903$ & 7 & 5.2 & 18.5 & $2.8\sigma$\\
+DESI DR1 BAO\footnotemark[2] & 5 & 7.3 & 20.0 & $3.5\sigma$\\
+SDSS BAO\footnotemark[3] & 5 & 7.5 & 15.1 & $2.8\sigma$\\
 \end{tabular}
 \end{ruledtabular}
-\footnotetext[1]{A subset of the DR2 data, so not independent of it.}
-\footnotetext[2]{Treats $\FAP$ as Gaussian. Shares some sky with DESI.}
+\footnotetext[1]{Ref.~\cite{Sanders2026} above $z=0.8$; baseline values at $z=0.510$, 0.706 and 2.330. Largely the same galaxies as the baseline.}
+\footnotetext[2]{A subset of the DR2 data, so not independent of it.}
+\footnotetext[3]{Treats $\FAP$ as Gaussian. Shares some sky with DESI.}
 \end{table}
 
 Figure~\ref{fig:fap} and Table~\ref{tab:fits} show the results. \LCDM\ gives $\Omega_m=0.300\,^{+0.018}_{-0.016}$ and
@@ -128,6 +135,12 @@ reached under timescape.
 1.0 to the \LCDM\ $\chi^2$, so it is not an outlier in that model. However, an unusually low distortion near $z\simeq1$
 has been noted in the same data~\cite{Chavan2026}, and SDSS has no equivalent bin. An unrecognized error there would
 weaken our conclusion substantially.
+
+\paragraph*{Unified tracer.} Ref.~\cite{Sanders2026} recombined the overlapping DESI samples into single catalogs and found no
+tracer-dependent systematics at $0.8<z<1.6$. Replacing the baseline values there gives $5.6\sigma$ in similar bins
+and $4.7\sigma$ in finer ones (Table~\ref{tab:fits}). The finer binning spreads the evidence over more, noisier points. Without the most
+constraining bin both give $2.8\sigma$. These fits share most galaxies with the baseline, so they test robustness and are not
+independent evidence.
 
 \paragraph*{Supernovae.} Supernovae and BAO also require different void fractions. Fitting DES-Dovekie~\cite{Popovic2026} with a free
 absolute magnitude gives $\fv=0.85$. All DESI DR2 BAO distances with one free ruler give
@@ -164,6 +177,19 @@ $(1+\epsilon)^3=\alpha_\parallel/\alpha_\perp$. This places the data about 6\% b
 $z\simeq0.55$. The direction and size match DESI's at $z=0.706$, but the significance is only $1.3\sigma$. The same galaxies
 analyzed assuming \LCDM\ lie only $0.4\sigma$ below the same prediction, so this is at most weak support.
 
+\section{Cosmic voids}
+The stacked shapes of voids also measure $\FAP$, without BAO. In BOSS, Ref.~\cite{Nadathur2020} reported $\FAP=0.686\pm0.007$ at
+$z=0.57$ (measurement in Ref.~\cite{Nadathur2019}), and Ref.~\cite{Hamaus2020} $0.588\pm0.004$ at $z=0.51$. Timescape with $\fv=0.71$ predicts 0.730 and
+0.640, so these values lie 6\% and 8\% below it. Any $0.60\leq\fv\leq0.85$ gives at least 6\%. The offset has the sign
+and size of the one in DESI BAO, at a lower redshift and with different systematics.
+
+We do not assign this a significance or combine it with the BAO result, for three reasons. The quoted errors assume
+that void centers respond to the assumed geometry as galaxies do, which was later shown to underestimate
+them~\cite{Radinovic2024,Fraser2025}. The two measurements use overlapping data. Most importantly, the test assumes that stacked voids are
+statistically spherical in the average geometry, with galaxy motions around them modeled with standard
+gravity. In timescape, voids are regions of negative curvature whose expansion and clocks differ from the average, so this assumption
+need not hold. A prediction for stacked void shapes in timescape would be needed to turn this into a test.
+
 \section{Conclusions}
 Using only ratios of distances at the same redshift, DESI DR2 BAO reject the timescape tracker solution at
 $5.7\sigma$, while flat \LCDM\ fits well. The result does not depend on the sound horizon, on the Hubble
@@ -171,7 +197,7 @@ constant, or on supernovae. It therefore answers the objection that earlier BAO 
 not fully answer the objection that BAO should be extracted from galaxy catalogs assuming timescape. Our
 estimate puts that effect more than twenty times below what is needed, but without reconstruction.
 
-Three limits apply. The significance depends strongly on one redshift bin. The test concerns the
+Three limits apply. The significance depends strongly on one redshift bin, in both the baseline and the unified-tracer data. The test concerns the
 tracker solution, not every model with backreaction; verdicts on others depend on how light propagation is
 treated~\cite{Davari2026}. And it says nothing in favor of a cosmological constant over evolving dark energy.
 Applying the method of Ref.~\cite{Heinesen2019} to the DESI catalogs, with and without reconstruction, would settle the
@@ -205,7 +231,13 @@ They have not yet been checked by a cosmologist. The code and results are public
 \bibitem{Chavan2026} P. Chavan and T. Guha Sarkar, \arx{2612.40706}.
 \bibitem{Popovic2026} B. Popovic \textit{et al.} (DES Collaboration), Mon. Not. R. Astron. Soc., \href{https://doi.org/10.1093/mnras/stag632}{doi:10.1093/mnras/stag632}, \arx{2511.07517}.
 \bibitem{Brout2022} D. Brout \textit{et al.}, Astrophys. J. \textbf{938}, 110 (2022), \arx{2202.04077}.
+\bibitem{Sanders2026} N. Sanders \textit{et al.}, \arx{2608.27830}.
 \bibitem{DESIfid} A. P\'erez-Fern\'andez \textit{et al.}, J. Cosmol. Astropart. Phys. 01 (2025) 144, \arx{2406.06085}.
 \bibitem{Heinesen2020} A. Heinesen, C. Blake, and D.~L. Wiltshire, J. Cosmol. Astropart. Phys. 01 (2020) 038, \arx{1908.11508}.
+\bibitem{Nadathur2020} S. Nadathur, W.~J. Percival, F. Beutler, and H.~A. Winther, \arx{2001.11044}.
+\bibitem{Nadathur2019} S. Nadathur \textit{et al.}, \arx{1904.01030}.
+\bibitem{Hamaus2020} N. Hamaus \textit{et al.}, \arx{2007.07895}.
+\bibitem{Radinovic2024} S. Radinovi\'c \textit{et al.}, \arx{2407.02699}.
+\bibitem{Fraser2025} T.~S. Fraser \textit{et al.}, \arx{2407.03221}.
 \end{thebibliography}
 \end{document}

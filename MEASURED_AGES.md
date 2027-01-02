@@ -44,12 +44,12 @@ The same 28 supernovae, YEPS / TMJ11 ages, published residuals and errors:
 | and large-scale motions corrected | -0.020 ± 0.024 / -0.010 ± 0.008 |
 | Or: simply leave out the four galaxies that differ by more than 500 km/s | -0.031 ± 0.023 / -0.013 ± 0.008 |
 
-The four are the hosts of SN 1999ej, 2003ic, 2005al and 2007ci. Galaxies in a cluster move at up to about 1000 km/s, which at z = 0.015 shifts the brightness residual by 0.3-0.5 mag.
+The four are the hosts of SN 1999ej, 2003ic, 2005al and 2007ci. Galaxies in a cluster move at up to about 1000 km/s, which at z = 0.015 shifts the brightness residual by 0.3-0.4 mag.
 Leaving them out also lowers the scatter (0.205 to 0.169 mag). The remaining difference comes from light curves, the colour coefficient and the weights.
 We assume the published residuals use the redshifts in their table 1; the last row does not depend on that.
 
 ## Limits
-- This does not show there is no age effect: the combined error allows about half of the proposal at 2σ with standard corrections, and nearly all of it with everything fitted.
+- This does not show there is no age effect: the combined error allows about 60% of the proposal at 2σ with standard corrections, and all of it with everything fitted.
 - The three Kang age models differ by about a factor of two in scale, which is as large as the differences under discussion.
 - R19 drops from -0.037 (published, same hosts) to -0.015 before any host correction. We did not trace why in detail; part is the weighting.
 - Recent work with ages near the supernova itself finds a strong step between young and old: 0.16 mag at 4.9σ for 56 supernovae with host mass fitted

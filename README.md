@@ -73,6 +73,8 @@ added. Only Pantheon+ results with a free step were affected.
 
 [`DESI_QUASARS.md`](DESI_QUASARS.md): hunting for the cause. Part of the quasar excess looks like a colour-calibration drift, the rest is unexplained. DESI DR1 cannot settle it.
 
+[`GAIA_QUASARS.md`](GAIA_QUASARS.md): quasars chosen by Gaia alone, without WISE, show no excess along the CMB direction once dust is calibrated. This points to the WISE sample, not to motion.
+
 [`REDSHIFT_DIPOLE_METHOD.md`](REDSHIFT_DIPOLE_METHOD.md): a published way to measure our speed from quasar redshifts does not respond to planted speeds when the steps follow the real sky.
 
 ## Draft paper
@@ -157,6 +159,8 @@ reproduction that frees both together across samples; no claim of priority is ma
     python scripts/40_tomographic_data.py
     python scripts/41_evolving_drivers.py
     python scripts/43_timescape_key_point.py
+    python scripts/45_gaia_quasars.py           # DIPOLE_DATA/gaia: made from the public Gaia DR4 archive by scripts/get_gaia.sh
+    python scripts/46_gaia_dust.py
 
 Data commits used: sn_data 61d9643, bao_data bb0c1c9, planck-lite-py 2c0d0f6.
 Third-party data are not redistributed here.

@@ -49,6 +49,9 @@ added. Only Pantheon+ results with a free step were affected.
 ## Is the acceleration directional?
 [`DIRECTIONAL.md`](DIRECTIONAL.md): is the acceleration only in one direction (Sarkar)? The dipole is local and expected; the acceleration stays.
 
+## Does supernova ageing remove the acceleration?
+[`AGE_CORRECTION.md`](AGE_CORRECTION.md): at the full proposed size it removes the supernova evidence for acceleration today, but not the need for dark energy.
+
 ## Draft paper
 [`paper/timescape.pdf`](paper/timescape.pdf): a ruler-free test of timescape with DESI. Draft, not peer reviewed.
 
@@ -110,6 +113,7 @@ reproduction that frees both together across samples; no claim of priority is ma
     python scripts/19_updated_data.py
     python scripts/20_directional.py
     python scripts/21_directional_checks.py
+    python scripts/22_age_correction.py
 
 Data commits used: sn_data 61d9643, bao_data bb0c1c9, planck-lite-py 2c0d0f6.
 Third-party data are not redistributed here.

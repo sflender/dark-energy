@@ -37,7 +37,7 @@ So the strength of the evidence does depend on these corrections, but we do not 
 would lower our significances, so this point is not settled.
 
 ## Limits
-- Supernova age corrections, which push q_m positive in 2606.09650, were not tested.
+- Supernova age corrections, which push q_m positive in 2606.09650, were not tested here; see [`AGE_CORRECTION.md`](AGE_CORRECTION.md).
 - All fits with Ω_m and Ω_Λ assume a uniform universe at large distances. The relativistic tilted model has no worked-out distance prediction that we could fit.
 - Agreement with ΛCDM motions does not show that the tilted explanation is wrong, only that the dipole does not require it.
 - The quasar and radio-galaxy dipole anomaly is separate and untouched by this test.
